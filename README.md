@@ -12,7 +12,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/4%2B-Full_Stack_Projects-ECBDD8?style=for-the-badge&labelColor=0A0A0A" alt="Projects" />
   <img src="https://img.shields.io/badge/3-AI_%26_Python_Certs-ECBDD8?style=for-the-badge&labelColor=0A0A0A" alt="Certifications" />
-  <img src="https://img.shields.io/badge/DEV--101-Class_Representative-ECBDD8?style=for-the-badge&labelColor=0A0A0A" alt="Role" />
+  <img src="https://img.shields.io/badge/FS-201-ECBDD8?style=for-the-badge&labelColor=0A0A0A" alt="Role" />
 </p>
 
 ## 🧬 about
