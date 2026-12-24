@@ -20,8 +20,8 @@
 ```python
 me = {
     "does":     "Full Stack Web Development (React, Laravel, Node.js & Python)",
-    "based":    "Casablanca, Morocco",
-    "role":     "Student Representative (Responsable) — DEV-101",
+    "based":    "Morocco",
+    "role":     "Student FS-201",
     "degree":   "Développement Digital, OFPPT ISTA NTIC Sidi Maârouf",
     "building": "OptimStock (PFE capstone: bilingual POS, inventory & credit manager)",
     "learning": "Microservices, Docker, SonarQube & Machine Learning",
